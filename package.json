@@ -1,0 +1,44 @@
+{
+  "name": "debug-log-cleaner",
+  "displayName": "Debug Log Cleaner",
+  "description": "Highlights and automatically cleans temporary developer logs before commits",
+  "version": "1.0.0",
+  "publisher": "ayus-paudel",
+  "author": "Ayus Paudel",
+  "icon": "logo.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "logs",
+    "cleanup",
+    "developer tools",
+    "console",
+    "pre-commit"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "log-cleaner.cleanLogs",
+        "title": "Clean Dev Logs",
+        "icon": "$(trash)"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "log-cleaner.cleanLogs",
+          "group": "modification"
+        }
+      ]
+    }
+  }
+}
+
